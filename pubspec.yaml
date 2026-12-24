@@ -1,0 +1,19 @@
+name: serenity_core
+description: Shared plumbing for serenityapps apps. One-time support notice, usage tracking, store links.
+publish_to: none
+version: 0.1.0
+
+environment:
+  sdk: ^3.8.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  serenity_ui:
+    git:
+      url: https://github.com/serenityapps/design-system
+      ref: fcb60f20c8cc84f3926a4608cc1cbc2525db4766
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
