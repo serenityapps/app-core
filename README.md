@@ -1,5 +1,10 @@
 # serenity_core
 
+> **Moved to [serenityapps/kit](https://github.com/serenityapps/kit/tree/main/packages/serenity_core) (`packages/serenity_core`).**
+> Development continues there, with history kept. This repo is no longer updated and will be archived; old SHAs
+> stay fetchable, so existing pins keep resolving. Depend on the kit instead:
+> `serenity_core: {git: {url: https://github.com/serenityapps/kit, ref: <kit main SHA>, path: packages/serenity_core}}`
+
 Shared plumbing for every [serenityapps](https://github.com/serenityapps) app.
 
 > Utility apps that just work. Free, open source (Apache 2.0), no ads,
