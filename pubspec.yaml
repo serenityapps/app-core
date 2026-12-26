@@ -1,7 +1,7 @@
 name: serenity_core
 description: Shared plumbing for serenityapps apps. One-time support notice, usage tracking, store links.
 publish_to: none
-version: 0.1.0
+version: 0.2.0
 
 environment:
   sdk: ^3.8.0
